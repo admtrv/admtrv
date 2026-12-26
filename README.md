@@ -49,7 +49,10 @@ Weekly development stats:
 <!--START_SECTION:waka-->
 
 ```txt
-No activity tracked
+C++           53 mins               ██████████████▓░░░░░░░░░░   58.35 %
+Markdown      20 mins               █████▓░░░░░░░░░░░░░░░░░░░   22.85 %
+CMake         13 mins               ███▓░░░░░░░░░░░░░░░░░░░░░   14.19 %
+Objective-C   4 mins                █░░░░░░░░░░░░░░░░░░░░░░░░   04.61 %
 ```
 
 <!--END_SECTION:waka-->
